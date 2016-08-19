@@ -1,4 +1,4 @@
-例子：
+# 例子：
 public class Sample2_1 {
 	public static void main(String args[]) {
 		
@@ -18,3 +18,4 @@ public class Sample2_1 {
         2.表达式中有一个操作数为long类型，则该表达式的结果为long型。
         3.表达式中有一个操作数为float类型，则该表达式的结果为float型。
         4.表达式中有一个操作数为double类型，则该表达式的结果为double型。
+    自增、自减运算并不进行类型提升。
